@@ -1,87 +1,250 @@
 <!DOCTYPE html>
 <html lang="sl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#102844">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<title>Microsoft Flight Simulator 2024</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#102844">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <title>Microsoft Flight Simulator 2024</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<details class="dostopnost">
-<summary>◉ Dostopnost</summary>
-<div class="dostopnost-panel">
-<strong>Nastavitve prikaza</strong>
-<label><span>Večje besedilo</span><input type="checkbox" id="vecje-besedilo"></label>
-<label><span>Večji kontrast</span><input type="checkbox" id="visok-kontrast"></label>
-</div>
-</details>
-<header id="domov">
-<nav class="navigacija">
-<a class="logotip" href="#domov">FLIGHT SIMULATOR <span>2024</span></a>
-<div class="meni"><a href="#igra">O igri</a><a href="#znacilnosti">Značilnosti</a><a href="#nacini">Career mode</a><a href="#podatki">Zahteve</a><a href="#galerija">Galerija</a></div>
-</nav>
-</header>
-<section class="hero">
-<div class="hero-vsebina">
-<p class="oznaka">MICROSOFT FLIGHT SIMULATOR</p>
-<h1>Microsoft Flight Simulator <span>2024</span></h1>
-<p class="hero-opis">Doživi svet iz zraka. Leti nad mesti, gorami in oceani ter raziskuj planet na povsem nov način.</p>
-<a class="gumb" href="#igra">Odkrij igro</a>
-</div>
-</section>
-<main>
-<section id="igra" class="sekcija uvod">
-<div><p class="majhen-naslov">DOBRODOŠEL NA KROVU</p><h2>Letenje brez meja</h2>
-<p>Microsoft Flight Simulator 2024 je letalska simulacija, v kateri lahko prevzameš vlogo pilota in raziskuješ skoraj vsak kotiček sveta. Igra združuje podrobno izdelana letala, realistične vremenske razmere in zelo obsežen digitalni prikaz Zemlje.</p>
-<p>Izbereš lahko miren polet nad gorami ali pa zahtevnejšo nalogo, pri kateri moraš natančno upravljati letalo. <strong>Vsak polet je nova izkušnja</strong>, saj se vreme, svetloba in okolica spreminjajo.</p>
-<p><em>Glavni cilj igre je čim bolj pristno doživetje letenja.</em></p></div>
-<img class="uvod-slika" src="https://flightsimulator.azureedge.net/wp-content/uploads/2025/03/MFS2024_Screenshots_Showcase2023-01_3840x2160_RGB-scaled.jpg" alt="Letala nad pokrajino">
-</section>
-<hr>
-<section id="znacilnosti" class="sekcija">
-<div class="naslov-sekcije"><p class="majhen-naslov">KAJ PONUJA IGRA?</p><h2>Glavne značilnosti</h2></div>
-<div class="kartice">
-<div class="kartica"><p class="stevilka">01</p><h3>Ogromen svet</h3><p>Razišči mesta, oceane, gore, letališča in naravne znamenitosti po vsem svetu.</p></div>
-<div class="kartica"><p class="stevilka">02</p><h3>Realistično vreme</h3><p>Med letom se srečaš z oblaki, vetrom, nevihtami, nočjo in različnimi vremenskimi pogoji.</p></div>
-<div class="kartica"><p class="stevilka">03</p><h3>Različna letala</h3><p>Upravljaj različne vrste letal - od manjših športnih do velikih potniških letal.</p></div>
-</div>
-</section>
-<hr>
-<section id="nacini" class="sekcija nacini">
-<img class="nacini-slika" src="https://i.postimg.cc/htdfQxJg/Sans-titre2.png" alt="Rumeno letalo pri gašenju požara">
-<div><p class="majhen-naslov">VEČ KOT NAVADEN POLET</p><h2>Postani pravi pilot</h2>
-<p>V kariernem načinu lahko napreduješ kot pilot in opravljaš različne letalske naloge. Z izkušnjami odklepaš nove izzive in se preizkusiš v različnih vlogah.</p>
-<ul class="seznam"><li>Gašenje gozdnih požarov z letalom</li><li>Iskanje in reševanje ljudi s helikopterjem</li><li>Letenje do oddaljenih naftnih ploščadi</li><li>Prevoz potnikov in tovora</li></ul></div>
-</section>
-<hr>
-<section id="podatki" class="sekcija">
-<div class="naslov-sekcije"><p class="majhen-naslov">PREDEN VZLETIŠ</p><h2>Podatki o igri in sistemske zahteve</h2></div>
-<div class="podatkovne-kartice">
-<div class="podatkovna-kartica"><h3>Osnovni podatki</h3><table>
-<tr><th>Podatek</th><th>Opis</th></tr><tr><td>Razvijalec</td><td>Asobo Studio</td></tr><tr><td>Izdajatelj</td><td>Xbox Game Studios</td></tr><tr><td>Datum izida</td><td>19. november 2024</td></tr><tr><td>Platforme</td><td>PC, Xbox Series X|S, PS5</td></tr><tr><td>Žanr</td><td>Letalska simulacija</td></tr></table></div>
-<div class="podatkovna-kartica"><h3>Sistemske zahteve za PC</h3><table class="specifikacije">
-<tr><th>Komponenta</th><th>Minimalne</th><th>Priporočene</th><th>Idealne</th></tr>
-<tr><td>OS</td><td>Windows 10*</td><td>Windows 10*</td><td>Windows 10*</td></tr><tr><td>DirectX</td><td>12</td><td>12</td><td>12</td></tr><tr><td>Procesor</td><td>Ryzen 5 2600X / i7-6800K</td><td>Ryzen 7 2700X / i7-10700K</td><td>Ryzen 9 7900X / i7-14700K</td></tr>
-<tr><td>Grafika</td><td>RX 5700 / GTX 970</td><td>RX 5700 XT / RTX 2080</td><td>RX 7900 XT / RTX 4080</td></tr><tr><td>RAM</td><td>16 GB</td><td>32 GB</td><td>64 GB</td></tr><tr><td>VRAM</td><td>4 GB</td><td>8 GB</td><td>12 GB</td></tr><tr><td>Disk</td><td>50 GB</td><td>50 GB</td><td>50 GB</td></tr><tr><td>Internet</td><td>10 Mb/s</td><td>50 Mb/s</td><td>100 Mb/s</td></tr></table><p class="opomba">*Windows 10 z zadnjo posodobitvijo. Podatki so povzeti iz uradnih sistemskih zahtev.</p></div>
-<div class="podatkovna-kartica uradna-kartica"><p class="majhen-naslov">PRIPRAVLJEN NA VZLET?</p><h3>Preizkusi igro</h3><p>Na uradni strani si oglej več informacij, posnetke in različice igre.</p><a class="gumb" href="https://www.flightsimulator.com/microsoft-flight-simulator-2024/" target="_blank" rel="noopener noreferrer">Obišči uradno stran ↗</a></div>
-</div></section>
-<hr>
-<section id="galerija" class="sekcija">
-<div class="naslov-sekcije"><p class="majhen-naslov">POGLEJ SI SVET</p><h2>Galerija</h2><p>Klikni na sliko za večji prikaz.</p></div>
-<div class="galerija">
-<div class="slika-kartica"><a href="#slika1"><img src="https://flightsimulator.azureedge.net/wp-content/uploads/2025/11/MSFS_Limitless_Screenshot_01-scaled.jpg" alt="Letalo ob tornadu"></a><h3>Zahtevno vreme</h3><p>Tornada, snežni meteži in nepredvidljive razmere.</p></div>
-<div class="slika-kartica"><a href="#slika2"><img src="https://images.cgames.de/images/gamestar/226/microsoft-flight-simulator-2024_6323681.jpg" alt="Letalo nad zeleno dolino"></a><h3>Različne pokrajine</h3><p>Od zelenih dolin do mogočnih kanjonov.</p></div>
-<div class="slika-kartica"><a href="#slika3"><img src="https://xboxwire.thesourcemediaassets.com/sites/8/2024/09/MSFS2024_OilRig_Helipad01-6f3cf767e6f5a41a94a1-1900x1080.jpg" alt="Helikopter na naftni ploščadi"></a><h3>Karierne naloge</h3><p>Gorsko reševanje in delo na morju.</p></div>
-</div>
-<p class="opomba-slik">Galerijske slike se nalagajo s spletnih strani njihovih avtorjev.</p>
-</section>
-<hr>
-<section class="sekcija viri"><h2>Izvedi več</h2><p>Za dodatne informacije obišči uradno spletno stran igre ali stran Xbox.</p><a href="https://www.flightsimulator.com/microsoft-flight-simulator-2024/" target="_blank" rel="noopener noreferrer">Microsoft Flight Simulator</a><a href="https://www.xbox.com/en-us/games/microsoft-flight-simulator-2024/" target="_blank" rel="noopener noreferrer">Xbox - Flight Simulator 2024</a></section>
-</main>
-<div class="lightbox" id="slika1"><a class="lightbox-ozadje" href="#galerija"> </a><figure><img src="https://flightsimulator.azureedge.net/wp-content/uploads/2025/11/MSFS_Limitless_Screenshot_01-scaled.jpg" alt="Letalo ob tornadu"><figcaption>Zahtevno vreme</figcaption><a href="#galerija">Zapri ×</a></figure></div>
-<div class="lightbox" id="slika2"><a class="lightbox-ozadje" href="#galerija"> </a><figure><img src="https://images.cgames.de/images/gamestar/226/microsoft-flight-simulator-2024_6323681.jpg" alt="Letalo nad dolino"><figcaption>Različne pokrajine</figcaption><a href="#galerija">Zapri ×</a></figure></div>
-<div class="lightbox" id="slika3"><a class="lightbox-ozadje" href="#galerija"> </a><figure><img src="https://xboxwire.thesourcemediaassets.com/sites/8/2024/09/MSFS2024_OilRig_Helipad01-6f3cf767e6f5a41a94a1-1900x1080.jpg" alt="Helikopter na ploščadi"><figcaption>Karierne naloge</figcaption><a href="#galerija">Zapri ×</a></figure></div>
-<footer><p>Projektna spletna stran | Microsoft Flight Simulator 2024</p><a class="na-vrh" href="#domov">Na vrh strani ↑</a></footer>
-</body></html>
+    <!-- Nastavitve dostopnosti brez JavaScripta -->
+    <details class="dostopnost">
+        <summary><span class="dostopnost-ikona">◉</span> Dostopnost</summary>
+        <div class="dostopnost-panel">
+            <div class="dostopnost-glava">
+                <span class="dostopnost-mala-ikona">◉</span>
+                <div>
+                    <strong>Nastavitve prikaza</strong>
+                    <small>Prilagodi stran svojim potrebam</small>
+                </div>
+            </div>
+            <label class="dostopnost-opcija" for="vecje-besedilo">
+                <span><strong>Večje besedilo</strong><small>Lažje branje vsebine</small></span>
+                <input type="checkbox" id="vecje-besedilo">
+            </label>
+            <label class="dostopnost-opcija" for="visok-kontrast">
+                <span><strong>Večji kontrast</strong><small>Bolj izrazite barve</small></span>
+                <input type="checkbox" id="visok-kontrast">
+            </label>
+            <p>Možnosti lahko kadarkoli izklopiš.</p>
+        </div>
+    </details>
+    <!-- Glava strani in navigacija -->
+    <header id="domov">
+        <nav class="navigacija">
+            <a class="logotip" href="#domov">FLIGHT SIMULATOR <span>2024</span></a>
+            <div class="meni">
+                <a href="#igra">O igri</a>
+                <a href="#znacilnosti">Značilnosti</a>
+                <a href="#nacini">Career mode</a>
+                <a href="#podatki">Zahteve</a>
+                <a href="#galerija">Galerija</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Uvodni del strani -->
+    <section class="hero">
+        <div class="hero-vsebina">
+            <p class="oznaka">MICROSOFT FLIGHT SIMULATOR</p>
+            <h1>Microsoft Flight Simulator <span>2024</span></h1>
+            <p class="hero-opis">Doživi svet iz zraka. Leti nad mesti, gorami in oceani ter raziskuj planet na povsem nov način.</p>
+            <a class="gumb" href="#igra">Odkrij igro</a>
+        </div>
+    </section>
+
+    <main>
+        <!-- Kratka predstavitev igre -->
+        <section id="igra" class="sekcija uvod">
+            <div>
+                <p class="majhen-naslov">DOBRODOŠEL NA KROVU</p>
+                <h2>Letenje brez meja</h2>
+                <p>Microsoft Flight Simulator 2024 je letalska simulacija, v kateri lahko prevzameš vlogo pilota in raziskuješ skoraj vsak kotiček sveta. Igra združuje podrobno izdelana letala, realistične vremenske razmere in zelo obsežen digitalni prikaz Zemlje.</p>
+                <p>Izbereš lahko miren polet nad gorami ali pa zahtevnejšo nalogo, pri kateri moraš natančno upravljati letalo. <strong>Vsak polet je nova izkušnja</strong>, saj se vreme, svetloba in okolica spreminjajo.</p>
+                <p><em>Glavni cilj igre je čim bolj pristno doživetje letenja.</em></p>
+            </div>
+            <img class="uvod-slika" src="https://flightsimulator.azureedge.net/wp-content/uploads/2025/03/MFS2024_Screenshots_Showcase2023-01_3840x2160_RGB-scaled.jpg" alt="Tri akrobatska letala letijo nad puščavsko pokrajino Monument Valley">
+        </section>
+
+        <hr>
+
+        <!-- Najpomembnejše značilnosti igre -->
+        <section id="znacilnosti" class="sekcija">
+            <div class="naslov-sekcije">
+                <p class="majhen-naslov">KAJ PONUJA IGRA?</p>
+                <h2>Glavne značilnosti</h2>
+            </div>
+            <div class="kartice">
+                <div class="kartica">
+                    <p class="stevilka">01</p>
+                    <h3>Ogromen svet</h3>
+                    <p>Razišči mesta, oceane, gore, letališča in naravne znamenitosti po vsem svetu.</p>
+                </div>
+                <div class="kartica">
+                    <p class="stevilka">02</p>
+                    <h3>Realistično vreme</h3>
+                    <p>Med letom se srečaš z oblaki, vetrom, nevihtami, nočjo in različnimi vremenskimi pogoji.</p>
+                </div>
+                <div class="kartica">
+                    <p class="stevilka">03</p>
+                    <h3>Različna letala</h3>
+                    <p>Upravljaj različne vrste letal - od manjših športnih letal do velikih potniških letal.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Karierni način in posebne letalske naloge -->
+        <section id="nacini" class="sekcija nacini">
+            <img class="nacini-slika" src="https://i.postimg.cc/htdfQxJg/Sans-titre2.png" alt="Rumeno letalo spušča vodo nad gozdnim požarom">
+            <div>
+                <p class="majhen-naslov">VEČ KOT NAVADEN POLET</p>
+                <h2>Postani pravi pilot</h2>
+                <p>V kariernem načinu lahko napreduješ kot pilot in opravljaš različne letalske naloge. Z izkušnjami odklepaš nove izzive in se preizkusiš v različnih vlogah.</p>
+                <ul class="seznam">
+                    <li>Gašenje gozdnih požarov z letalom</li>
+                    <li>Iskanje in reševanje ljudi s helikopterjem</li>
+                    <li>Letenje do oddaljenih naftnih ploščadi</li>
+                    <li>Prevoz potnikov in tovora</li>
+                </ul>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Osnovni podatki, sistemske zahteve in uradna povezava -->
+        <section id="podatki" class="sekcija">
+            <div class="naslov-sekcije">
+                <p class="majhen-naslov">PREDEN VZLETIŠ</p>
+                <h2>Podatki o igri in sistemske zahteve</h2>
+            </div>
+            <div class="podatkovne-kartice">
+                <div class="podatkovna-kartica">
+                    <h3>Osnovni podatki</h3>
+                    <table>
+                        <tr><th>Podatek</th><th>Opis</th></tr>
+                        <tr><td>Razvijalec</td><td>Asobo Studio</td></tr>
+                        <tr><td>Izdajatelj</td><td>Xbox Game Studios</td></tr>
+                        <tr><td>Datum izida</td><td>19. november 2024</td></tr>
+                        <tr><td>Platforme</td><td>PC, Xbox Series X|S, PS5 / PS5 Pro</td></tr>
+                        <tr><td>Žanr</td><td>Letalska simulacija</td></tr>
+                    </table>
+                </div>
+
+                <div class="podatkovna-kartica">
+                    <h3>Sistemske zahteve za PC</h3>
+                    <table class="specifikacije">
+                        <tr><th>Komponenta</th><th>Minimalne</th><th>Priporočene</th><th>Idealne</th></tr>
+                        <tr><td>OS</td><td>Windows 10*</td><td>Windows 10*</td><td>Windows 10*</td></tr>
+                        <tr><td>DirectX</td><td>12</td><td>12</td><td>12</td></tr>
+                        <tr><td>Procesor</td><td>Ryzen 5 2600X / i7-6800K</td><td>Ryzen 7 2700X / i7-10700K</td><td>Ryzen 9 7900X / i7-14700K</td></tr>
+                        <tr><td>Grafika</td><td>RX 5700 / GTX 970</td><td>RX 5700 XT / RTX 2080</td><td>RX 7900 XT / RTX 4080</td></tr>
+                        <tr><td>RAM</td><td>16 GB</td><td>32 GB</td><td>64 GB</td></tr>
+                        <tr><td>VRAM</td><td>4 GB</td><td>8 GB</td><td>12 GB</td></tr>
+                        <tr><td>Disk</td><td>50 GB</td><td>50 GB</td><td>50 GB</td></tr>
+                        <tr><td>Internet</td><td>10 Mb/s</td><td>50 Mb/s</td><td>100 Mb/s</td></tr>
+                    </table>
+                    <p class="opomba">*Windows 10 z zadnjo posodobitvijo. Vsi podatki so povzeti iz uradnih sistemskih zahtev za PC.</p>
+                </div>
+
+                <div class="podatkovna-kartica uradna-kartica">
+                    <p class="majhen-naslov">PRIPRAVLJEN NA VZLET?</p>
+                    <h3>Preizkusi igro</h3>
+                    <p>Na uradni strani si oglej več informacij, posnetke in različice igre.</p>
+                    <a class="gumb" href="https://www.flightsimulator.com/microsoft-flight-simulator-2024/" target="_blank" rel="noopener noreferrer">Obišči uradno stran ↗</a>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Galerija: predogledi se menjajo s CSS; klik odpre povečano sliko -->
+        <section id="galerija" class="sekcija">
+            <div class="naslov-sekcije">
+                <p class="majhen-naslov">POGLEJ SI SVET</p>
+                <h2>Galerija</h2>
+                <p>Klikni na sliko za večji prikaz. Predogledi se samodejno zamenjajo na vsake 3 sekunde.</p>
+            </div>
+
+            <div class="galerija">
+                <div class="slika-kartica">
+                    <div class="predogled dva-posnetka">
+                        <a class="predogled-prva" href="#vreme1"><img src="https://flightsimulator.azureedge.net/wp-content/uploads/2025/11/MSFS_Limitless_Screenshot_01-scaled.jpg" alt="Letalo leti ob tornadu"></a>
+                        <a class="predogled-druga" href="#vreme2"><img src="https://parallel42.com/cdn/shop/files/Screenshot_4K8.png?v=1765573670&width=3816" alt="Letalo leti skozi snežni metež"></a>
+                    </div>
+                    <h3>Zahtevno vreme</h3>
+                    <p>Tornada, snežni meteži in nepredvidljive razmere.</p>
+                </div>
+
+                <div class="slika-kartica">
+                    <div class="predogled dva-posnetka">
+                        <a class="predogled-prva" href="#pokrajina1"><img src="https://images.cgames.de/images/gamestar/226/microsoft-flight-simulator-2024_6323681.jpg" alt="Letalo leti nad zeleno rečno dolino"></a>
+                        <a class="predogled-druga" href="#pokrajina2"><img src="https://forums.flightsimulator.com/uploads/default/original/4X/9/7/d/97de578d8d8c6db5bf4bd1088ac6ab8f3f0dba5e.jpeg" alt="Grand Canyon iz zraka"></a>
+                    </div>
+                    <h3>Različne pokrajine</h3>
+                    <p>Od zelenih dolin in Alp do mogočnega Grand Canyona.</p>
+                </div>
+
+                <div class="slika-kartica">
+                    <div class="predogled trije-posnetki">
+                        <a class="predogled-prva" href="#naloga1"><img src="https://i.postimg.cc/htdfQxJg/Sans-titre2.png" alt="Rumeno letalo spušča vodo nad gozdom"></a>
+                        <a class="predogled-druga" href="#naloga2"><img src="https://img.xboxachievements.com/images/monthly_2023_06/screenshots/10074/med_microsoftflightsimulator2024_screenshot_03_2ed57631-7de0-41b1-851a-45efbbcc5667.jpg" alt="Helikopter rešuje osebo v gorah"></a>
+                        <a class="predogled-tretja" href="#naloga3"><img src="https://xboxwire.thesourcemediaassets.com/sites/8/2024/09/MSFS2024_OilRig_Helipad01-6f3cf767e6f5a41a94a1-1900x1080.jpg" alt="Helikopter na ploščadi naftne ploščadi"></a>
+                    </div>
+                    <h3>Karierne naloge</h3>
+                    <p>Gašenje požarov, gorsko reševanje in delo na morju.</p>
+                </div>
+            </div>
+            <p class="opomba-slik">Galerijske slike se nalagajo s spletnih strani njihovih avtorjev, zato je za prikaz potrebna internetna povezava.</p>
+        </section>
+
+        <hr>
+
+        <!-- Zunanje povezave -->
+        <section class="sekcija viri">
+            <h2>Izvedi več</h2>
+            <p>Za dodatne informacije obišči uradno spletno stran igre ali stran Xbox.</p>
+            <a href="https://www.flightsimulator.com/microsoft-flight-simulator-2024/" target="_blank" rel="noopener noreferrer">Microsoft Flight Simulator</a>
+            <a href="https://www.xbox.com/en-us/games/microsoft-flight-simulator-2024/" target="_blank" rel="noopener noreferrer">Xbox - Flight Simulator 2024</a>
+        </section>
+    </main>
+
+    <!-- Povečane slike. Povezave s puščicami premikajo samo znotraj iste teme. -->
+    <div class="lightbox" id="vreme1">
+        <a class="lightbox-ozadje" href="#galerija" aria-label="Zapri sliko"></a>
+        <div class="lightbox-vsebina"><a class="puscica" href="#vreme2" aria-label="Naslednja slika">‹</a><figure><img src="https://flightsimulator.azureedge.net/wp-content/uploads/2025/11/MSFS_Limitless_Screenshot_01-scaled.jpg" alt="Letalo leti ob tornadu"><figcaption>Tornado med poletom</figcaption></figure><a class="puscica" href="#vreme2" aria-label="Naslednja slika">›</a><a class="zapri" href="#galerija">×</a></div>
+    </div>
+    <div class="lightbox" id="vreme2">
+        <a class="lightbox-ozadje" href="#galerija" aria-label="Zapri sliko"></a>
+        <div class="lightbox-vsebina"><a class="puscica" href="#vreme1" aria-label="Prejšnja slika">‹</a><figure><img src="https://parallel42.com/cdn/shop/files/Screenshot_4K8.png?v=1765573670&width=3816" alt="Letalo leti skozi snežni metež"><figcaption>Letenje skozi snežni metež</figcaption></figure><a class="puscica" href="#vreme1" aria-label="Naslednja slika">›</a><a class="zapri" href="#galerija">×</a></div>
+    </div>
+    <div class="lightbox" id="pokrajina1">
+        <a class="lightbox-ozadje" href="#galerija" aria-label="Zapri sliko"></a>
+        <div class="lightbox-vsebina"><a class="puscica" href="#pokrajina2" aria-label="Prejšnja slika">‹</a><figure><img src="https://images.cgames.de/images/gamestar/226/microsoft-flight-simulator-2024_6323681.jpg" alt="Letalo nad zeleno rečno dolino"><figcaption>Zelena rečna dolina</figcaption></figure><a class="puscica" href="#pokrajina2" aria-label="Naslednja slika">›</a><a class="zapri" href="#galerija">×</a></div>
+    </div>
+    <div class="lightbox" id="pokrajina2">
+        <a class="lightbox-ozadje" href="#galerija" aria-label="Zapri sliko"></a>
+        <div class="lightbox-vsebina"><a class="puscica" href="#pokrajina1" aria-label="Prejšnja slika">‹</a><figure><img src="https://forums.flightsimulator.com/uploads/default/original/4X/9/7/d/97de578d8d8c6db5bf4bd1088ac6ab8f3f0dba5e.jpeg" alt="Grand Canyon iz zraka"><figcaption>Grand Canyon, Arizona</figcaption></figure><a class="puscica" href="#pokrajina1" aria-label="Naslednja slika">›</a><a class="zapri" href="#galerija">×</a></div>
+    </div>
+    <div class="lightbox" id="naloga1">
+        <a class="lightbox-ozadje" href="#galerija" aria-label="Zapri sliko"></a>
+        <div class="lightbox-vsebina"><a class="puscica" href="#naloga3" aria-label="Prejšnja slika">‹</a><figure><img src="https://i.postimg.cc/htdfQxJg/Sans-titre2.png" alt="Rumeno letalo spušča vodo nad gozdom"><figcaption>Gašenje gozdnega požara</figcaption></figure><a class="puscica" href="#naloga2" aria-label="Naslednja slika">›</a><a class="zapri" href="#galerija">×</a></div>
+    </div>
+    <div class="lightbox" id="naloga2">
+        <a class="lightbox-ozadje" href="#galerija" aria-label="Zapri sliko"></a>
+        <div class="lightbox-vsebina"><a class="puscica" href="#naloga1" aria-label="Prejšnja slika">‹</a><figure><img src="https://img.xboxachievements.com/images/monthly_2023_06/screenshots/10074/med_microsoftflightsimulator2024_screenshot_03_2ed57631-7de0-41b1-851a-45efbbcc5667.jpg" alt="Helikopter rešuje osebo v gorah"><figcaption>Gorsko reševanje s helikopterjem</figcaption></figure><a class="puscica" href="#naloga3" aria-label="Naslednja slika">›</a><a class="zapri" href="#galerija">×</a></div>
+    </div>
+    <div class="lightbox" id="naloga3">
+        <a class="lightbox-ozadje" href="#galerija" aria-label="Zapri sliko"></a>
+        <div class="lightbox-vsebina"><a class="puscica" href="#naloga2" aria-label="Prejšnja slika">‹</a><figure><img src="https://xboxwire.thesourcemediaassets.com/sites/8/2024/09/MSFS2024_OilRig_Helipad01-6f3cf767e6f5a41a94a1-1900x1080.jpg" alt="Helikopter na naftni ploščadi"><figcaption>Letalska naloga na naftni ploščadi</figcaption></figure><a class="puscica" href="#naloga1" aria-label="Naslednja slika">›</a><a class="zapri" href="#galerija">×</a></div>
+    </div>
+
+    <footer>
+        <p>Projektna spletna stran | Microsoft Flight Simulator 2024 | Jakob Leban</p>
+        <a class="na-vrh" href="#domov">Na vrh strani ↑</a>
+    </footer>
+</body>
+</html>
