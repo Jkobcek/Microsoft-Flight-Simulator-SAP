@@ -144,8 +144,10 @@ footer p { margin: 0; font-size: 13px; }
 .dostopnost-ikona { font-size: 18px; }
 .dostopnost-panel {
     position: absolute; right: 0; bottom: 62px; width: 290px; padding: 20px;
-    border: 1px solid #d8e6f2; border-radius: 18px; background: #fff;
-    color: #172d49; box-shadow: 0 12px 35px #10284435;
+    border: 1px solid #ffffffa8; border-radius: 18px;
+    background: rgba(245, 250, 255, .88); backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    color: #172d49; box-shadow: 0 14px 38px #10284445;
 }
 .dostopnost-glava { display: flex; align-items: center; gap: 12px; padding-bottom: 15px; border-bottom: 1px solid #e3edf5; }
 .dostopnost-mala-ikona {
@@ -156,24 +158,59 @@ footer p { margin: 0; font-size: 13px; }
 .dostopnost-glava small, .dostopnost-opcija small { display: block; margin-top: 4px; color: #718399; font-size: 11px; font-weight: normal; }
 .dostopnost-opcija {
     display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    margin-top: 13px; padding: 12px; border: 1px solid #e3edf5; border-radius: 12px;
-    background: #f8fbfe; cursor: pointer;
+    margin-top: 13px; padding: 12px; border: 1px solid #ffffffb8; border-radius: 12px;
+    background: rgba(255, 255, 255, .58); cursor: pointer;
+    transition: background .2s, border-color .2s;
 }
+.dostopnost-opcija:hover { background: rgba(255, 255, 255, .9); border-color: #9cc9e8; }
 .dostopnost-opcija input { width: 18px; height: 18px; accent-color: #087fc5; cursor: pointer; }
 .dostopnost-panel p { margin: 14px 2px 0; color: #718399; font-size: 11px; }
 body:has(#vecje-besedilo:checked) p,
 body:has(#vecje-besedilo:checked) li,
 body:has(#vecje-besedilo:checked) td,
 body:has(#vecje-besedilo:checked) th { font-size: 1.15em; }
-body:has(#visok-kontrast:checked) { color: #071629; background: #fff; }
-body:has(#visok-kontrast:checked) .kartica,
-body:has(#visok-kontrast:checked) .podatkovna-kartica,
-body:has(#visok-kontrast:checked) .slika-kartica { background: #fff; border: 2px solid #102844; }
-body:has(#visok-kontrast:checked) p,
-body:has(#visok-kontrast:checked) li,
-body:has(#visok-kontrast:checked) td { color: #071629; }
+/* Temni način */
+body:has(#temni-nacin:checked) {
+    color: #e5edf7;
+    background: linear-gradient(135deg, #101c2c, #17283d 50%, #20283d);
+}
+body:has(#temni-nacin:checked) h2,
+body:has(#temni-nacin:checked) h3 { color: #eaf3ff; }
+body:has(#temni-nacin:checked) .kartica,
+body:has(#temni-nacin:checked) .podatkovna-kartica,
+body:has(#temni-nacin:checked) .slika-kartica {
+    color: #e5edf7; background: rgba(30, 48, 69, .92);
+    border-color: #48617b; box-shadow: 0 10px 28px #0004;
+}
+body:has(#temni-nacin:checked) .kartica p,
+body:has(#temni-nacin:checked) .slika-kartica p,
+body:has(#temni-nacin:checked) .opomba,
+body:has(#temni-nacin:checked) .opomba-slik,
+body:has(#temni-nacin:checked) .seznam,
+body:has(#temni-nacin:checked) .uvod p,
+body:has(#temni-nacin:checked) .nacini p { color: #c2d0df; }
+body:has(#temni-nacin:checked) th { color: #eaf3ff; background: #294866; }
+body:has(#temni-nacin:checked) td { color: #e0eaf5; }
+body:has(#temni-nacin:checked) th,
+body:has(#temni-nacin:checked) td { border-color: #526a82; }
+body:has(#temni-nacin:checked) .uradna-kartica {
+    background: linear-gradient(145deg, #263f5a, #353653);
+}
+body:has(#temni-nacin:checked) .viri a { color: #75caff; }
+body:has(#temni-nacin:checked) hr { border-top-color: #52677e; }
+body:has(#temni-nacin:checked) .dostopnost-panel {
+    color: #eaf3ff; background: rgba(20, 36, 54, .9); border-color: #59718b;
+}
+body:has(#temni-nacin:checked) .dostopnost-glava { border-bottom-color: #40566d; }
+body:has(#temni-nacin:checked) .dostopnost-glava small,
+body:has(#temni-nacin:checked) .dostopnost-opcija small,
+body:has(#temni-nacin:checked) .dostopnost-panel p { color: #b7c8da; }
+body:has(#temni-nacin:checked) .dostopnost-opcija {
+    background: rgba(255, 255, 255, .08); border-color: #526a82;
+}
+body:has(#temni-nacin:checked) .dostopnost-opcija:hover { background: rgba(255, 255, 255, .15); }
 
-/* Prilagoditev različnim velikostim zaslona */
+/* Prilagoditev različnim velikostim zaslonov */
 img { max-width: 100%; }
 .podatkovna-kartica { min-width: 0; overflow-x: auto; }
 @media (max-width: 900px) {
@@ -185,11 +222,17 @@ img { max-width: 100%; }
 }
 @media (max-width: 600px) {
     .navigacija, footer { padding: 18px 6%; }
-    .navigacija { align-items: flex-start; }
+    .navigacija { align-items: center; flex-wrap: nowrap; gap: 8px; }
     .logotip { font-size: 16px; }
-    .meni { width: 100%; gap: 10px 16px; }
-    .meni a { font-size: 12px; }
-    .hero { min-height: 420px; padding: 55px 7%; background-position: center; }
+    .meni { display: none; }
+    .meni-mobil { display: block; position: relative; margin-left: auto; }
+    .meni-mobil summary { list-style: none; cursor: pointer; color: white; font-size: 19px; line-height: 1; padding: 8px 10px; border: 1px solid #ffffff55; border-radius: 8px; background: #1b3b5d; }
+    .meni-mobil summary::-webkit-details-marker { display: none; }
+    .meni-mobil summary span { font-size: 19px; }
+    .meni-mobil-vsebina { position: absolute; top: calc(100% + 8px); right: 0; z-index: 30; display: flex; flex-direction: column; min-width: 175px; padding: 7px; border: 1px solid #ffffff35; border-radius: 10px; background: #102844; box-shadow: 0 8px 22px #0005; }
+    .meni-mobil-vsebina a { padding: 11px 12px; color: white; font-size: 14px; border-radius: 6px; }
+    .meni-mobil-vsebina a:hover { background: #1d456b; color: #75d1ff; }
+    .hero { min-height: 420px; padding: 55px 7%; background-image: linear-gradient(135deg, #102844, #1c456b); }
     h1 { font-size: clamp(32px, 9vw, 46px); }
     .hero-opis { font-size: 15px; }
     .sekcija { width: 88%; margin: 45px auto; }
@@ -206,5 +249,7 @@ img { max-width: 100%; }
     footer { flex-wrap: wrap; gap: 10px; }
     .dostopnost { right: 12px; bottom: 12px; }
     .dostopnost-panel { width: min(290px, calc(100vw - 24px)); }
-    .dostopnost summary { padding: 12px 16px; }
+    .dostopnost summary { width: 46px; height: 46px; padding: 0; justify-content: center; border-radius: 50%; }
+    .dostopnost summary .dostopnost-ikona { font-size: 23px; }
+    .dostopnost summary .dostopnost-napis { display: none; }
 }
