@@ -11,7 +11,7 @@
 <body>
     <!-- Nastavitve dostopnosti brez JavaScripta -->
     <details class="dostopnost">
-        <summary><span class="dostopnost-ikona">◉</span> Dostopnost</summary>
+        <summary aria-label="Nastavitve dostopnosti"><span class="dostopnost-ikona">◉</span><span class="dostopnost-napis">Dostopnost</span></summary>
         <div class="dostopnost-panel">
             <div class="dostopnost-glava">
                 <span class="dostopnost-mala-ikona">◉</span>
@@ -24,9 +24,9 @@
                 <span><strong>Večje besedilo</strong><small>Lažje branje vsebine</small></span>
                 <input type="checkbox" id="vecje-besedilo">
             </label>
-            <label class="dostopnost-opcija" for="visok-kontrast">
-                <span><strong>Večji kontrast</strong><small>Bolj izrazite barve</small></span>
-                <input type="checkbox" id="visok-kontrast">
+            <label class="dostopnost-opcija" for="temni-nacin">
+                <span><strong>Temni način</strong><small>Temnejše ozadje strani</small></span>
+                <input type="checkbox" id="temni-nacin">
             </label>
             <p>Možnosti lahko kadarkoli izklopiš.</p>
         </div>
@@ -42,6 +42,16 @@
                 <a href="#podatki">Zahteve</a>
                 <a href="#galerija">Galerija</a>
             </div>
+            <details class="meni-mobil">
+                <summary aria-label="Odpri navigacijo"><span>☰</span></summary>
+                <div class="meni-mobil-vsebina">
+                    <a href="#igra">O igri</a>
+                    <a href="#znacilnosti">Značilnosti</a>
+                    <a href="#nacini">Career mode</a>
+                    <a href="#podatki">Zahteve</a>
+                    <a href="#galerija">Galerija</a>
+                </div>
+            </details>
         </nav>
     </header>
 
